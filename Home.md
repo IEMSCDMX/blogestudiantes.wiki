@@ -1,1 +1,1 @@
-Welcome to the blogestudiantes wiki!
+¡Bienvenidos al wiki del Blog de Estudiantes!
